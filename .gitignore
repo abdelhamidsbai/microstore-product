@@ -1,0 +1,141 @@
+# Binaries and executables
+*.dll
+*.exe
+*.so
+*.dylib
+*.o
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.iml
+*.vcxproj.user
+
+# Build artifacts
+bin/
+obj/
+*.csproj.user
+*.csproj.*.user
+
+# NuGet
+.nuget/
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# dotnet
+.dotnet/
+.NET/
+runtimes/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+/app/data/
+
+# Local development
+local.db
+test.db
+
+# Docker
+*.dockerfile
+docker-compose.override.yml
+.dockerignore
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# Helm
+Chart.lock
+charts/
+
+# Logs
+*.log
+logs/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+yarn.lock
+package-lock.json
+
+# Temporary files
+*.tmp
+*.temp
+/temp/
+/tmp/
+
+# Build output
+dist/
+build/
+
+# IDE settings
+*.vscode
+.idea
+
+# Git
+.git/
+.gitattributes
+
+# Node
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Coverage
+coverage/
+.coverage
+*.cover
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+*.lnk
